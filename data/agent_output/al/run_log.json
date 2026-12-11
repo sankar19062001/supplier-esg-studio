@@ -1,0 +1,168 @@
+{
+ "generated": "2026-12-02 10:29",
+ "state": "running",
+ "stages": {
+  "discover": "done",
+  "download": "done",
+  "extract": "done",
+  "verify": "done",
+  "gaps": "done"
+ },
+ "log": [
+  {
+   "t": 0.1,
+   "level": "info",
+   "stage": "discover",
+   "msg": "Starting evidence run for Ashok Leyland (buyer)."
+  },
+  {
+   "t": 0.1,
+   "level": "info",
+   "stage": "discover",
+   "msg": "Found a manually added file: BRSR 25-26.pdf"
+  },
+  {
+   "t": 1.9,
+   "level": "info",
+   "stage": "discover",
+   "msg": "5 candidate document(s) for Ashok Leyland: al_brsr26, al_sr25, al_coc, al_proc, BRSR 25-26"
+  },
+  {
+   "t": 1.9,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://nsearchives.nseindia.com/corporate/BRSR_500477_20072026173605.pdf"
+  },
+  {
+   "t": 2.1,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved al_brsr26 (1225 KB)."
+  },
+  {
+   "t": 2.1,
+   "level": "info",
+   "stage": "download",
+   "msg": "Using stored copy of al_sr25 (14479 KB)."
+  },
+  {
+   "t": 2.2,
+   "level": "info",
+   "stage": "download",
+   "msg": "Using stored copy of al_coc (344 KB)."
+  },
+  {
+   "t": 2.2,
+   "level": "info",
+   "stage": "download",
+   "msg": "Using stored copy of al_proc (897 KB)."
+  },
+  {
+   "t": 2.2,
+   "level": "info",
+   "stage": "download",
+   "msg": "Using stored copy of BRSR 25-26 (8 KB)."
+  },
+  {
+   "t": 2.2,
+   "level": "ok",
+   "stage": "download",
+   "msg": "5 document(s) available, 0 could not be retrieved."
+  },
+  {
+   "t": 6.4,
+   "level": "info",
+   "stage": "read",
+   "msg": "Read al_brsr26: 41 pages, 136K characters."
+  },
+  {
+   "t": 6.4,
+   "level": "info",
+   "stage": "extract",
+   "msg": "Asking the model about 8 indicators in al_brsr26 (pages 10, 28, 40)."
+  },
+  {
+   "t": 6.7,
+   "level": "info",
+   "stage": "extract",
+   "msg": "Using Groq model openai/gpt-oss-120b."
+  },
+  {
+   "t": 26.6,
+   "level": "info",
+   "stage": "read",
+   "msg": "Read al_sr25: 78 pages, 314K characters."
+  },
+  {
+   "t": 26.6,
+   "level": "info",
+   "stage": "extract",
+   "msg": "Asking the model about 8 indicators in al_sr25 (pages 2, 58, 59)."
+  },
+  {
+   "t": 26.6,
+   "level": "info",
+   "stage": "extract",
+   "msg": "Pausing 41s to stay inside the per-minute token limit."
+  },
+  {
+   "t": 69.6,
+   "level": "info",
+   "stage": "read",
+   "msg": "Read al_coc: 16 pages, 39K characters."
+  },
+  {
+   "t": 69.6,
+   "level": "info",
+   "stage": "extract",
+   "msg": "Asking the model about 8 indicators in al_coc (pages 1, 6, 7, 15)."
+  },
+  {
+   "t": 69.6,
+   "level": "info",
+   "stage": "extract",
+   "msg": "Pausing 59s to stay inside the per-minute token limit."
+  },
+  {
+   "t": 129.3,
+   "level": "info",
+   "stage": "read",
+   "msg": "Read al_proc: 4 pages, 7K characters."
+  },
+  {
+   "t": 129.3,
+   "level": "info",
+   "stage": "extract",
+   "msg": "Asking the model about 8 indicators in al_proc (pages 1, 2, 3, 4)."
+  },
+  {
+   "t": 129.3,
+   "level": "info",
+   "stage": "extract",
+   "msg": "Pausing 60s to stay inside the per-minute token limit."
+  },
+  {
+   "t": 190.7,
+   "level": "warn",
+   "stage": "read",
+   "msg": "BRSR 25-26: almost no text found - probably a scanned PDF (OCR needed)."
+  },
+  {
+   "t": 190.7,
+   "level": "ok",
+   "stage": "verify",
+   "msg": "Verification: 4 verified, 1 need review, 0 rejected because the quote or number was not in the document."
+  },
+  {
+   "t": 190.7,
+   "level": "ok",
+   "stage": "gaps",
+   "msg": "0 indicator gap(s) written to the gap report."
+  }
+ ],
+ "groq": {
+  "model": "openai/gpt-oss-120b",
+  "calls": 4,
+  "tokens": 10914
+ }
+}

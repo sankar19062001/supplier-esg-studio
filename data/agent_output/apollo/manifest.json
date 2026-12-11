@@ -1,0 +1,62 @@
+[
+ {
+  "id": "ap_sr26",
+  "title": "Sustainability Report FY26",
+  "type": "sr",
+  "fy": "FY26",
+  "url": "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/reports-new/2026/Apollo%20Tyres_SR_FY26_Final.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\apollo\\ap_sr26.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 11937704,
+  "sha256": "422f92b408fb07d7861b3d1c05c28631245bac9d5ea1069a0341ed2e860feb06"
+ },
+ {
+  "id": "ap_ar26",
+  "title": "Annual Report FY26 (contains BRSR)",
+  "type": "brsr",
+  "fy": "FY26",
+  "url": "https://nsearchives.nseindia.com/annual_reports/AR_29578_APOLLOTYRE_2025_2026_A_11077364_06072026125039.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\apollo\\ap_ar26.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 11077364,
+  "sha256": "d9c78174f61cc4c4d6076881de2b37733bb06189241686bd899f1159ea69cb2b"
+ },
+ {
+  "id": "ap_tgt26",
+  "title": "Sustainability Targets (July 2026)",
+  "type": "policy",
+  "fy": "FY26",
+  "url": "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/others/others/Sustainability%20Target_July2026.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\apollo\\ap_tgt26.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 349097,
+  "sha256": "57dd60c481947ffcefc9055e9ce80557f996877a6e26478be21e6a9f3678b5eb"
+ },
+ {
+  "id": "ap_nrp",
+  "title": "Sustainable Natural Rubber Policy v3 (Dec 2025)",
+  "type": "policy",
+  "fy": "FY26",
+  "url": "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/policy/policy/ASNRP_V3_English_1st%20Dec25.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\apollo\\ap_nrp.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 561617,
+  "sha256": "9215a079cbc24dc6f7b3c4d8d4290c6a2e3463262daa6eb00a78c3030bc7fe67"
+ },
+ {
+  "id": "ap_sr24",
+  "title": "ESG Report 2023-24",
+  "type": "sr",
+  "fy": "FY24",
+  "url": "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/reports-new/2024/Sustainability%20Report-FY2024.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\apollo\\ap_sr24.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 9310910,
+  "sha256": "dc131edfc50e46870cd62ef3790e717f38306c3bf7d9cbdcee0ea4a54313e2cb"
+ }
+]

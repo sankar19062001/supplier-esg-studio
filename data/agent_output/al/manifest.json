@@ -1,0 +1,62 @@
+[
+ {
+  "id": "al_brsr26",
+  "title": "BRSR FY2025-26 (with BRSR Core assurance)",
+  "type": "brsr",
+  "fy": "FY26",
+  "url": "https://nsearchives.nseindia.com/corporate/BRSR_500477_20072026173605.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\al\\al_brsr26.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 1254929,
+  "sha256": "d7f8b39f1933c2541c4aca1533a8c06075a3d9b49b025880a03fdb98fe03e929"
+ },
+ {
+  "id": "al_sr25",
+  "title": "Sustainability Report 2024-25",
+  "type": "sr",
+  "fy": "FY25",
+  "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/10/Sustainability-Report-2024-25.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\al\\al_sr25.pdf",
+  "status": "cached",
+  "reason": "",
+  "bytes": 14827100,
+  "sha256": "f39b84424952a470d172a2c590b3f7b114b126b353c3dda1aa49f83b2f6adf24"
+ },
+ {
+  "id": "al_coc",
+  "title": "Supplier Code of Conduct (Jan 2024)",
+  "type": "policy",
+  "fy": "FY24",
+  "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/04/Supplier-Code-of-Conduct-090124.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\al\\al_coc.pdf",
+  "status": "cached",
+  "reason": "",
+  "bytes": 352654,
+  "sha256": "7478a8f3b3ba776ee9e15eaa825dd0a98b5931e4792a6e0a6566d53ec6bb5470"
+ },
+ {
+  "id": "al_proc",
+  "title": "Supplier ESG Assessment and Development Process",
+  "type": "policy",
+  "fy": "FY24",
+  "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/04/Supplier-ESG-Assessment-and-Development-Process-1.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\al\\al_proc.pdf",
+  "status": "cached",
+  "reason": "",
+  "bytes": 919249,
+  "sha256": "fd28d7c51b6a3763ce570a8810d487953bb1e3577fddae02bc1a11102e466ddf"
+ },
+ {
+  "id": "BRSR 25-26",
+  "title": "BRSR 25-26.pdf",
+  "type": "brsr",
+  "fy": "",
+  "url": "",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\al\\BRSR 25-26.pdf",
+  "status": "cached",
+  "reason": "",
+  "bytes": 8952,
+  "sha256": "1ad1389744256d00a880d3056834bab64e651a61653e190986d12ca98ce9e141"
+ }
+]

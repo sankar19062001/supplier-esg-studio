@@ -1,0 +1,17 @@
+{
+ "1": {
+  "name": "Tier 1 - the tyre maker",
+  "short": "Tier 1",
+  "blurb": "The supplier's own plants and management systems (what AL contracts with)."
+ },
+ "2": {
+  "name": "Tier 2 - the tyre maker's suppliers",
+  "short": "Tier 2",
+  "blurb": "Natural-rubber processors and dealers, synthetic rubber, carbon black, steel cord / bead wire, fabric, chemicals."
+ },
+ "3": {
+  "name": "Tier 3 - origin",
+  "short": "Tier 3",
+  "blurb": "Rubber smallholders and plantations, petrochemical and coal-tar feedstock, iron ore and steel mills."
+ }
+}

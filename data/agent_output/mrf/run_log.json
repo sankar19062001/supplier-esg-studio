@@ -1,0 +1,100 @@
+{
+ "generated": "2026-12-01 20:07",
+ "state": "running",
+ "stages": {
+  "discover": "done",
+  "download": "done",
+  "gaps": "done"
+ },
+ "log": [
+  {
+   "t": 0.0,
+   "level": "info",
+   "stage": "discover",
+   "msg": "Starting evidence run for MRF (supplier)."
+  },
+  {
+   "t": 0.1,
+   "level": "warn",
+   "stage": "discover",
+   "msg": "Could not open https://www.mrftyres.com/investors (HTTP 404 Not Found) - continuing with the directory."
+  },
+  {
+   "t": 0.1,
+   "level": "info",
+   "stage": "discover",
+   "msg": "4 candidate document(s) for MRF: mrf_brsr26, mrf_db25, mrf_brsr25, mrf_brp"
+  },
+  {
+   "t": 0.1,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://nsearchives.nseindia.com/corporate/MRF_14072026183045_BRSR.pdf"
+  },
+  {
+   "t": 0.6,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved mrf_brsr26 (1628 KB)."
+  },
+  {
+   "t": 0.6,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://www.mrftyres.com/downloads/ESG-Databook-FY24-25.pdf"
+  },
+  {
+   "t": 0.9,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved mrf_db25 (2495 KB)."
+  },
+  {
+   "t": 0.9,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://www.mrftyres.com/downloads/MRF-BRSR-FY-24-25.pdf"
+  },
+  {
+   "t": 1.1,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved mrf_brsr25 (866 KB)."
+  },
+  {
+   "t": 1.1,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://www.mrftyres.com/downloads/Business-Responsibility-Policy.pdf"
+  },
+  {
+   "t": 1.8,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved mrf_brp (5608 KB)."
+  },
+  {
+   "t": 1.8,
+   "level": "ok",
+   "stage": "download",
+   "msg": "4 document(s) available, 0 could not be retrieved."
+  },
+  {
+   "t": 1.8,
+   "level": "warn",
+   "stage": "extract",
+   "msg": "GROQ_API_KEY is not set - skipping AI extraction (documents are still downloaded and indexed)."
+  },
+  {
+   "t": 1.8,
+   "level": "warn",
+   "stage": "gaps",
+   "msg": "39 indicator gap(s) written to the gap report."
+  }
+ ],
+ "groq": {
+  "model": "",
+  "calls": 0,
+  "tokens": 0
+ }
+}

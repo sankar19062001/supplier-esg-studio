@@ -1,0 +1,125 @@
+{
+ "al": {
+  "name": "Ashok Leyland",
+  "fy": "FY26",
+  "turnover_cr": 44007.03,
+  "facts": [
+   {
+    "k": "Scope 1+2 emissions FY26",
+    "v": 82477.18,
+    "u": "tCO2e",
+    "s": "Earlier knowledge base (BRSR FY26 p.97-98)"
+   },
+   {
+    "k": "Scope 3, reported categories FY26",
+    "v": 161436.97,
+    "u": "tCO2e",
+    "s": "BRSR FY26 p.103. Reported categories do NOT include purchased goods (Cat 1) or use of sold products (Cat 11)."
+   },
+   {
+    "k": "Value-chain partners assessed for environmental impact FY26",
+    "v": 75.15,
+    "u": "%",
+    "s": "BRSR FY26 p.104"
+   },
+   {
+    "k": "Inputs sourced within India FY26",
+    "v": 98.51,
+    "u": "%",
+    "s": "BRSR FY26 p.105"
+   },
+   {
+    "k": "Sustainalytics ESG Risk Rating",
+    "v": 13.1,
+    "u": "Low risk",
+    "s": "Sustainalytics public page (Dec 2026)"
+   },
+   {
+    "k": "MSCI / LSEG",
+    "v": "BBB / 67",
+    "u": "",
+    "s": "As shown on company website"
+   }
+  ],
+  "targets": [
+   {
+    "id": "nz",
+    "name": "Net zero, all scopes",
+    "year": 2048,
+    "src": "BRSR FY26 p.77; Supplier ESG Process doc",
+    "kind": "climate"
+   },
+   {
+    "id": "re",
+    "name": "100% renewable energy (RE100)",
+    "year": 2030,
+    "status": "77% FY26",
+    "src": "BRSR FY26 p.77",
+    "kind": "climate"
+   },
+   {
+    "id": "sup",
+    "name": "100% significant suppliers assessed on ESG",
+    "year": 2025,
+    "status": "75.15% of value-chain partners assessed (FY26)",
+    "src": "AL Supplier ESG Assessment and Development Process",
+    "kind": "supply"
+   },
+   {
+    "id": "land",
+    "name": "Zero waste to landfill",
+    "year": "ongoing",
+    "status": "0 MT FY26",
+    "src": "BRSR FY26 p.101",
+    "kind": "waste"
+   },
+   {
+    "id": "defor",
+    "name": "No illegal deforestation in supply chain",
+    "year": "CoC",
+    "status": "Required of suppliers",
+    "src": "Supplier Code of Conduct s2",
+    "kind": "nature"
+   }
+  ],
+  "process": [
+   "Step 1 - identify significant suppliers: annual purchase volume and the top 80% of spend; also critical and non-substitutable suppliers.",
+   "Step 2 - training and a self-assessment for new significant suppliers.",
+   "Step 3 - BRSR Core self-assessment (E, S and G), validated by site visit or online.",
+   "Step 4 - risk-based audit and corrective action; major non-conformities need an action plan in 7 days; follow-up audit after 90 days.",
+   "Gap in AL's own process: it states no requirement for Tier 2 / Tier 3 suppliers beyond 'encourage suppliers to cascade the Code'. The Code does require Tier 1-4 safety compliance and origin mapping 'on request'."
+  ],
+  "sources": [
+   {
+    "t": "Ashok Leyland Supplier Code of Conduct",
+    "u": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/04/Supplier-Code-of-Conduct-090124.pdf"
+   },
+   {
+    "t": "Ashok Leyland Supplier ESG Assessment and Development Process",
+    "u": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/04/Supplier-ESG-Assessment-and-Development-Process-1.pdf"
+   },
+   {
+    "t": "Ashok Leyland BRSR FY2025-26",
+    "u": "https://nsearchives.nseindia.com/corporate/BRSR_500477_20072026173605.pdf"
+   }
+  ],
+  "assumptions": {
+   "vehicles": 185000,
+   "tyres_per_vehicle": 7,
+   "kg_per_tyre": 38,
+   "price_per_tyre": 11000,
+   "procurement_share_rev": 0.7,
+   "ef_base": 3.5,
+   "rm_share": 0.62,
+   "mfg_share": 0.3,
+   "sust_k": 0.5,
+   "mfg_elec": 0.6,
+   "veh_life_tco2": 350,
+   "rr_ratio": 3.1,
+   "sust_risk_total": 13.1,
+   "sc_share_of_risk": 0.2,
+   "tyre_risk_mult": 1.5,
+   "mgmt_gain": 0.5
+  }
+ }
+}

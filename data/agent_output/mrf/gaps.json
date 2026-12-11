@@ -1,0 +1,392 @@
+[
+ {
+  "ind": "t1_s12",
+  "label": "Scope 1 + 2 emissions",
+  "tier": 1,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 6 (Essential 7); sustainability report GHG table",
+  "ask": "Please share the supplier's latest disclosure on: Scope 1 + 2 emissions."
+ },
+ {
+  "ind": "t1_turn",
+  "label": "Revenue from operations",
+  "tier": 1,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Section A (Q.21); annual report",
+  "ask": "Please share the supplier's latest disclosure on: Revenue from operations."
+ },
+ {
+  "ind": "t1_int",
+  "label": "GHG intensity (Scope 1+2 per Rs crore)",
+  "tier": 1,
+  "scored": true,
+  "weight": 10,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 6 (Essential 7); BRSR Core attribute 1",
+  "ask": "Please share the supplier's latest disclosure on: GHG intensity (Scope 1+2 per Rs crore)."
+ },
+ {
+  "ind": "t1_re",
+  "label": "Renewable share of energy",
+  "tier": 1,
+  "scored": true,
+  "weight": 20,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 6 (Essential 1); energy table",
+  "ask": "Please share the supplier's latest disclosure on: Renewable share of energy."
+ },
+ {
+  "ind": "t1_sbt",
+  "label": "Science-based / net-zero target",
+  "tier": 1,
+  "scored": true,
+  "weight": 20,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Sustainability report - climate strategy; CDP C4.1/C4.2",
+  "ask": "Please share the supplier's latest disclosure on: Science-based / net-zero target."
+ },
+ {
+  "ind": "t1_s3",
+  "label": "Scope 3 reporting depth",
+  "tier": 1,
+  "scored": true,
+  "weight": 10,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 6 leadership indicators; CDP C6.5",
+  "ask": "Please share the supplier's latest disclosure on: Scope 3 reporting depth."
+ },
+ {
+  "ind": "t1_energy",
+  "label": "Total energy consumption",
+  "tier": 1,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 6 (Essential 1)",
+  "ask": "Please share the supplier's latest disclosure on: Total energy consumption."
+ },
+ {
+  "ind": "t1_energy_re",
+  "label": "Renewable energy consumed",
+  "tier": 1,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 6 (Essential 1)",
+  "ask": "Please share the supplier's latest disclosure on: Renewable energy consumed."
+ },
+ {
+  "ind": "t1_water",
+  "label": "Water withdrawal",
+  "tier": 1,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 6 (Essential 3)",
+  "ask": "Please share the supplier's latest disclosure on: Water withdrawal."
+ },
+ {
+  "ind": "t1_waste",
+  "label": "Total waste generated",
+  "tier": 1,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 6 (Essential 9)",
+  "ask": "Please share the supplier's latest disclosure on: Total waste generated."
+ },
+ {
+  "ind": "t1_landfill_mt",
+  "label": "Waste sent to landfill",
+  "tier": 1,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 6 (Essential 9)",
+  "ask": "Please share the supplier's latest disclosure on: Waste sent to landfill."
+ },
+ {
+  "ind": "t1_landfill",
+  "label": "Landfill share of waste",
+  "tier": 1,
+  "scored": true,
+  "weight": 8,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Derived from landfill / total waste",
+  "ask": "Please share the supplier's latest disclosure on: Landfill share of waste."
+ },
+ {
+  "ind": "t1_ltifr",
+  "label": "Lost-time injury frequency (workers)",
+  "tier": 1,
+  "scored": true,
+  "weight": 10,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 3 (Essential 11); BRSR Core attribute 5",
+  "ask": "Please share the supplier's latest disclosure on: Lost-time injury frequency (workers)."
+ },
+ {
+  "ind": "t1_assur",
+  "label": "External assurance of ESG data",
+  "tier": 1,
+  "scored": true,
+  "weight": 10,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Section A / assurance statement",
+  "ask": "Please share the supplier's latest disclosure on: External assurance of ESG data."
+ },
+ {
+  "ind": "t1_rating",
+  "label": "Best third-party ESG score (0-100)",
+  "tier": 1,
+  "scored": true,
+  "weight": 12,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Sustainability report - ESG ratings page",
+  "ask": "Please share the supplier's latest disclosure on: Best third-party ESG score (0-100)."
+ },
+ {
+  "ind": "t1_women",
+  "label": "Women in workforce",
+  "tier": 1,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 3 (Essential 1)",
+  "ask": "Please share the supplier's latest disclosure on: Women in workforce."
+ },
+ {
+  "ind": "t2_code",
+  "label": "Upstream suppliers signed supplier policy / code",
+  "tier": 2,
+  "scored": true,
+  "weight": 15,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Sustainability report - supply chain; BRSR Principle 5/2",
+  "ask": "Please share the supplier's latest disclosure on: Upstream suppliers signed supplier policy / code."
+ },
+ {
+  "ind": "t2_assess",
+  "label": "Procurement value covered by supplier ESG assessment / audit",
+  "tier": 2,
+  "scored": true,
+  "weight": 25,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 2/5 value-chain assessment; CDP C12.1",
+  "ask": "Please share the supplier's latest disclosure on: Procurement value covered by supplier ESG assessment / audit."
+ },
+ {
+  "ind": "t2_assess_n",
+  "label": "Number of suppliers ESG-assessed",
+  "tier": 2,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Sustainability report - supply chain",
+  "ask": "Please share the supplier's latest disclosure on: Number of suppliers ESG-assessed."
+ },
+ {
+  "ind": "t2_map",
+  "label": "Depth of supplier mapping",
+  "tier": 2,
+  "scored": true,
+  "weight": 10,
+  "reason": "not found in the 4 document(s) read",
+  "where": "CDP C1.24 (supplier tiers mapped); sustainability report",
+  "ask": "Please share the supplier's latest disclosure on: Depth of supplier mapping."
+ },
+ {
+  "ind": "t2_nrpol",
+  "label": "Natural-rubber suppliers signed NR policy",
+  "tier": 2,
+  "scored": true,
+  "weight": 10,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Natural rubber policy; sustainability report",
+  "ask": "Please share the supplier's latest disclosure on: Natural-rubber suppliers signed NR policy."
+ },
+ {
+  "ind": "t2_iso",
+  "label": "Inputs (by value) from ISO 14001-certified vendors",
+  "tier": 2,
+  "scored": true,
+  "weight": 10,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 2 (Q.3)",
+  "ask": "Please share the supplier's latest disclosure on: Inputs (by value) from ISO 14001-certified vendors."
+ },
+ {
+  "ind": "t2_sust",
+  "label": "Sustainable (recycled / renewable) material in tyres",
+  "tier": 2,
+  "scored": true,
+  "weight": 15,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Sustainability report - materials; CDP C3",
+  "ask": "Please share the supplier's latest disclosure on: Sustainable (recycled / renewable) material in tyres."
+ },
+ {
+  "ind": "t2_s3c1",
+  "label": "Purchased-goods (Cat 1) emissions disclosure",
+  "tier": 2,
+  "scored": true,
+  "weight": 10,
+  "reason": "not found in the 4 document(s) read",
+  "where": "CDP C6.5; sustainability report GHG inventory",
+  "ask": "Please share the supplier's latest disclosure on: Purchased-goods (Cat 1) emissions disclosure."
+ },
+ {
+  "ind": "t2_dec",
+  "label": "Supplier decarbonisation programme",
+  "tier": 2,
+  "scored": true,
+  "weight": 10,
+  "reason": "not found in the 4 document(s) read",
+  "where": "CDP C12.1; sustainability report",
+  "ask": "Please share the supplier's latest disclosure on: Supplier decarbonisation programme."
+ },
+ {
+  "ind": "t2_mat",
+  "label": "Raw materials with supplier-chain disclosure (of 5)",
+  "tier": 2,
+  "scored": true,
+  "weight": 10,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Derived from the five t2_src_* flags",
+  "ask": "Please share the supplier's latest disclosure on: Raw materials with supplier-chain disclosure (of 5)."
+ },
+ {
+  "ind": "t2_src_nr",
+  "label": "Natural rubber supply chain disclosed",
+  "tier": 2,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Natural rubber policy; sustainability report",
+  "ask": "Please share the supplier's latest disclosure on: Natural rubber supply chain disclosed."
+ },
+ {
+  "ind": "t2_src_sr",
+  "label": "Synthetic rubber supply chain disclosed",
+  "tier": 2,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Sustainability report; CDP",
+  "ask": "Please share the supplier's latest disclosure on: Synthetic rubber supply chain disclosed."
+ },
+ {
+  "ind": "t2_src_cb",
+  "label": "Carbon black supply chain disclosed",
+  "tier": 2,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Sustainability report; CDP",
+  "ask": "Please share the supplier's latest disclosure on: Carbon black supply chain disclosed."
+ },
+ {
+  "ind": "t2_src_steel",
+  "label": "Steel cord / bead wire supply chain disclosed",
+  "tier": 2,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Sustainability report; CDP",
+  "ask": "Please share the supplier's latest disclosure on: Steel cord / bead wire supply chain disclosed."
+ },
+ {
+  "ind": "t2_src_fabric",
+  "label": "Fabric / textile cord supply chain disclosed",
+  "tier": 2,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Sustainability report; CDP",
+  "ask": "Please share the supplier's latest disclosure on: Fabric / textile cord supply chain disclosed."
+ },
+ {
+  "ind": "t2_loc",
+  "label": "Local sourcing share",
+  "tier": 2,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 2 / 8",
+  "ask": "Please share the supplier's latest disclosure on: Local sourcing share."
+ },
+ {
+  "ind": "t2_msme",
+  "label": "Inputs from MSME / small producers",
+  "tier": 2,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "BRSR Principle 2 (Essential 4); BRSR Core attribute 7",
+  "ask": "Please share the supplier's latest disclosure on: Inputs from MSME / small producers."
+ },
+ {
+  "ind": "t3_trace",
+  "label": "Natural-rubber traceability depth",
+  "tier": 3,
+  "scored": true,
+  "weight": 30,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Natural rubber policy; sustainability report; CDP C1.24 / C2.x",
+  "ask": "Please share the supplier's latest disclosure on: Natural-rubber traceability depth."
+ },
+ {
+  "ind": "t3_trace_pct",
+  "label": "Share of NR volume traced to that depth",
+  "tier": 3,
+  "scored": false,
+  "weight": 0,
+  "reason": "not found in the 4 document(s) read",
+  "where": "CDP C1.24; sustainability report",
+  "ask": "Please share the supplier's latest disclosure on: Share of NR volume traced to that depth."
+ },
+ {
+  "ind": "t3_eudr",
+  "label": "EU Deforestation Regulation readiness",
+  "tier": 3,
+  "scored": true,
+  "weight": 20,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Sustainability report - risks; CDP forests",
+  "ask": "Please share the supplier's latest disclosure on: EU Deforestation Regulation readiness."
+ },
+ {
+  "ind": "t3_gpsnr",
+  "label": "GPSNR membership / policy alignment",
+  "tier": 3,
+  "scored": true,
+  "weight": 15,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Natural rubber policy",
+  "ask": "Please share the supplier's latest disclosure on: GPSNR membership / policy alignment."
+ },
+ {
+  "ind": "t3_smallholder",
+  "label": "Smallholder / community programme",
+  "tier": 3,
+  "scored": true,
+  "weight": 15,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Sustainability report - value chain; CSR",
+  "ask": "Please share the supplier's latest disclosure on: Smallholder / community programme."
+ },
+ {
+  "ind": "t3_feedstock",
+  "label": "Origin disclosure for synthetic rubber / carbon black / steel feedstock",
+  "tier": 3,
+  "scored": true,
+  "weight": 10,
+  "reason": "not found in the 4 document(s) read",
+  "where": "Rarely disclosed - ask the supplier directly",
+  "ask": "Please share the supplier's latest disclosure on: Origin disclosure for synthetic rubber / carbon black / steel feedstock."
+ }
+]

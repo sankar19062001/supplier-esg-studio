@@ -1,0 +1,74 @@
+{
+ "tyres": {
+  "name": "Tyres",
+  "unit": "tyre",
+  "materials": [
+   {
+    "id": "NR",
+    "name": "Natural rubber",
+    "mass": 0.38,
+    "co2": 0.28,
+    "tier2": "Dealers, traders, sheet / block processors",
+    "tier3": "Smallholder farms and plantations (mostly SE Asia and Kerala)"
+   },
+   {
+    "id": "SR",
+    "name": "Synthetic rubber",
+    "mass": 0.12,
+    "co2": 0.22,
+    "tier2": "Petrochemical producers (SBR, BR)",
+    "tier3": "Butadiene / styrene feedstock, crude and naphtha"
+   },
+   {
+    "id": "CB",
+    "name": "Carbon black",
+    "mass": 0.24,
+    "co2": 0.25,
+    "tier2": "Carbon-black makers",
+    "tier3": "Carbon-black oil, coal tar"
+   },
+   {
+    "id": "STEEL",
+    "name": "Steel cord & bead wire",
+    "mass": 0.14,
+    "co2": 0.17,
+    "tier2": "Wire-rod drawers, cord makers",
+    "tier3": "Steel mills, iron ore, coking coal"
+   },
+   {
+    "id": "FABRIC",
+    "name": "Textile cord (nylon / polyester)",
+    "mass": 0.04,
+    "co2": 0.04,
+    "tier2": "Yarn and fabric mills",
+    "tier3": "Caprolactam / PTA / PET chips"
+   },
+   {
+    "id": "CHEM",
+    "name": "Chemicals, oils, silica",
+    "mass": 0.08,
+    "co2": 0.04,
+    "tier2": "Specialty-chemical suppliers",
+    "tier3": "Mining (silica), petrochemicals"
+   }
+  ],
+  "refs": [
+   {
+    "t": "Tyres contain roughly 20-40% natural rubber; tyre industry uses over 70% of world natural rubber; ~90% of NR is grown in SE Asia; over 85% from smallholders",
+    "u": "https://www.sustainalytics.com/esg-research/resource/investors-esg-blog/tire-supply-chains-face-rising-deforestation-risks-as-traceability-requirements-tighten"
+   },
+   {
+    "t": "Only 55% of the world's largest tyre makers disclose NR traceability efforts (Sustainalytics)",
+    "u": "https://www.sustainalytics.com/esg-research/resource/investors-esg-blog/tire-supply-chains-face-rising-deforestation-risks-as-traceability-requirements-tighten"
+   },
+   {
+    "t": "Retreaded truck tyre emits ~135 kg (63.6%) less CO2 than a new one -> a new truck tyre is roughly 210 kg CO2e (~3.7 kg per kg for a ~57 kg tyre). Used to anchor the 3.5 kg/kg default.",
+    "u": "https://www.marangoni.com/premium-retreaded-tyres-outperformed-new-high-quality-tyres-in-a-new-life-cycle-analysis/"
+   },
+   {
+    "t": "SAE study: 1% fuel reduction per 3.1% rolling-resistance reduction for Class 8 tractor-trailers; heavy-duty vehicles use 15-30% of fuel to overcome rolling resistance",
+    "u": "https://saemobilus.sae.org/content/2014-01-2425"
+   }
+  ]
+ }
+}

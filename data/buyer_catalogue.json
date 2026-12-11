@@ -1,0 +1,50 @@
+[
+ {
+  "id": "b_s12",
+  "label": "Scope 1 + 2 emissions",
+  "unit": "tCO2e",
+  "find": "scope 1 scope 2 GHG emissions total"
+ },
+ {
+  "id": "b_s3",
+  "label": "Scope 3 emissions (reported categories)",
+  "unit": "tCO2e",
+  "find": "scope 3 emissions categories total"
+ },
+ {
+  "id": "b_turn",
+  "label": "Revenue from operations",
+  "unit": "Rs crore",
+  "find": "revenue from operations turnover"
+ },
+ {
+  "id": "b_nz",
+  "label": "Net-zero target year",
+  "unit": "year",
+  "find": "net zero target year"
+ },
+ {
+  "id": "b_re",
+  "label": "Renewable energy target",
+  "unit": "",
+  "find": "renewable energy target 100% year"
+ },
+ {
+  "id": "b_sup_t",
+  "label": "Supplier ESG assessment target",
+  "unit": "",
+  "find": "significant suppliers assessed ESG target year"
+ },
+ {
+  "id": "b_vc",
+  "label": "Value-chain partners assessed",
+  "unit": "%",
+  "find": "value chain partners assessed environmental impacts percentage"
+ },
+ {
+  "id": "b_rating",
+  "label": "ESG ratings held",
+  "unit": "",
+  "find": "Sustainalytics MSCI CDP rating score"
+ }
+]

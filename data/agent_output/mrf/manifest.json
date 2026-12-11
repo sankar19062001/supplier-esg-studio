@@ -1,0 +1,50 @@
+[
+ {
+  "id": "mrf_brsr26",
+  "title": "BRSR FY2025-26 (with BRSR Core assurance)",
+  "type": "brsr",
+  "fy": "FY26",
+  "url": "https://nsearchives.nseindia.com/corporate/MRF_14072026183045_BRSR.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\mrf\\mrf_brsr26.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 1667145,
+  "sha256": "fad7cb3452755b5f65c4780c1b6040fa0adaf4ea2b0da0299606b7044ad26382"
+ },
+ {
+  "id": "mrf_db25",
+  "title": "ESG Databook FY24-25",
+  "type": "sr",
+  "fy": "FY25",
+  "url": "https://www.mrftyres.com/downloads/ESG-Databook-FY24-25.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\mrf\\mrf_db25.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 2555710,
+  "sha256": "d2f740bb7d689f3276243f109e21d8e8cf0693c72a62b0e83ac66430f8f8c351"
+ },
+ {
+  "id": "mrf_brsr25",
+  "title": "BRSR FY2024-25",
+  "type": "brsr",
+  "fy": "FY25",
+  "url": "https://www.mrftyres.com/downloads/MRF-BRSR-FY-24-25.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\mrf\\mrf_brsr25.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 887036,
+  "sha256": "11f08d9b28f6e4c6fde6fe1b5283099e57f7e6bb1c7f10a05d00e52543950d11"
+ },
+ {
+  "id": "mrf_brp",
+  "title": "Business Responsibility Policy",
+  "type": "policy",
+  "fy": "FY25",
+  "url": "https://www.mrftyres.com/downloads/Business-Responsibility-Policy.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\mrf\\mrf_brp.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 5742601,
+  "sha256": "3f7c46221a288b803e14f81cd0fcea9faa42839b60dd51ebf79838d804485644"
+ }
+]

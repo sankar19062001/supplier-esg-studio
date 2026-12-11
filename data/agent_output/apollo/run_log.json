@@ -1,0 +1,112 @@
+{
+ "generated": "2026-12-01 20:07",
+ "state": "running",
+ "stages": {
+  "discover": "done",
+  "download": "done",
+  "gaps": "done"
+ },
+ "log": [
+  {
+   "t": 0.0,
+   "level": "info",
+   "stage": "discover",
+   "msg": "Starting evidence run for Apollo Tyres (supplier)."
+  },
+  {
+   "t": 0.4,
+   "level": "warn",
+   "stage": "discover",
+   "msg": "Could not open https://corporate.apollotyres.com/en-in/sustainability-and-ethics/ (HTTP 404 Not Found) - continuing with the directory."
+  },
+  {
+   "t": 0.4,
+   "level": "info",
+   "stage": "discover",
+   "msg": "5 candidate document(s) for Apollo Tyres: ap_sr26, ap_ar26, ap_tgt26, ap_nrp, ap_sr24"
+  },
+  {
+   "t": 0.4,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/reports-new/2026/Apollo%20Tyres_SR_FY26_Final.pdf"
+  },
+  {
+   "t": 2.8,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved ap_sr26 (11657 KB)."
+  },
+  {
+   "t": 2.9,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://nsearchives.nseindia.com/annual_reports/AR_29578_APOLLOTYRE_2025_2026_A_11077364_06072026125039.pdf"
+  },
+  {
+   "t": 6.0,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved ap_ar26 (10817 KB)."
+  },
+  {
+   "t": 6.0,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/others/others/Sustainability%20Target_July2026.pdf"
+  },
+  {
+   "t": 6.9,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved ap_tgt26 (340 KB)."
+  },
+  {
+   "t": 6.9,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/policy/policy/ASNRP_V3_English_1st%20Dec25.pdf"
+  },
+  {
+   "t": 8.0,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved ap_nrp (548 KB)."
+  },
+  {
+   "t": 8.0,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/reports-new/2024/Sustainability%20Report-FY2024.pdf"
+  },
+  {
+   "t": 9.3,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved ap_sr24 (9092 KB)."
+  },
+  {
+   "t": 9.3,
+   "level": "ok",
+   "stage": "download",
+   "msg": "5 document(s) available, 0 could not be retrieved."
+  },
+  {
+   "t": 9.3,
+   "level": "warn",
+   "stage": "extract",
+   "msg": "GROQ_API_KEY is not set - skipping AI extraction (documents are still downloaded and indexed)."
+  },
+  {
+   "t": 9.3,
+   "level": "warn",
+   "stage": "gaps",
+   "msg": "39 indicator gap(s) written to the gap report."
+  }
+ ],
+ "groq": {
+  "model": "",
+  "calls": 0,
+  "tokens": 0
+ }
+}

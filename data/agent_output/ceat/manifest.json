@@ -1,0 +1,74 @@
+[
+ {
+  "id": "ce_cdp25",
+  "title": "CDP Climate / Forests response FY2025",
+  "type": "cdp",
+  "fy": "FY25",
+  "url": "https://www.ceat.com/content/dam/ceat/ceat-revemp/pdf/cdp-response-fy-2025.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\ceat\\ce_cdp25.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 1663589,
+  "sha256": "6fc18952d778a08d2f047c6e45b15b2f216946b338ae1ffe841864d9223b754e"
+ },
+ {
+  "id": "ce_assur",
+  "title": "GRI and BRSR assurance statement (SGS)",
+  "type": "assurance",
+  "fy": "FY25",
+  "url": "https://www.ceat.com/content/dam/ceat/ceat-revemp/pdf/gri-and-brsr-assurance-statement.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\ceat\\ce_assur.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 1431094,
+  "sha256": "06d8f7c6f1003eda45b345365980cfe077f68e5d404284ea9bebc80bd5ff548c"
+ },
+ {
+  "id": "ce_nrp",
+  "title": "Sustainable Natural Rubber Policy",
+  "type": "policy",
+  "fy": "FY25",
+  "url": "https://www.ceat.com/content/dam/ceat/pdf/sustainability-page/ceat-sustainable-natural-rubber-policy.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\ceat\\ce_nrp.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 203894,
+  "sha256": "c55f6a92f074ae265f2762602b950c25fdca753355df59b01411e447d1dba3fa"
+ },
+ {
+  "id": "ce_dma",
+  "title": "Double Materiality Assessment Report",
+  "type": "policy",
+  "fy": "FY25",
+  "url": "https://www.ceat.com/content/dam/ceat/pdf/sustainability-page/ceat-double-materiality-report.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\ceat\\ce_dma.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 849605,
+  "sha256": "ff7de7034564ce41a80ffe2de4b4b7eb124d154391226e918ec69ec30c962394"
+ },
+ {
+  "id": "ce_ar25",
+  "title": "Integrated Annual Report FY25",
+  "type": "sr",
+  "fy": "FY25",
+  "url": "https://www.ceat.com/content/dam/ceat/pdf/CEATinsides210825Spreadwebupload1.pdf",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\ceat\\ce_ar25.pdf",
+  "status": "downloaded",
+  "reason": "",
+  "bytes": 33105781,
+  "sha256": "ea100f9c43f1bb9f9d7bbcd411ee1f13c56c5506f9b761caa3a4d542a40a8fd3"
+ },
+ {
+  "id": "ce_ar26",
+  "title": "Integrated Annual Report FY26 (BRSR inside)",
+  "type": "sr",
+  "fy": "FY26",
+  "url": "",
+  "path": "E:\\MBA IIM Mumbai\\Module 6\\Intelligent ESG\\supplier-esg-studio\\data\\reports\\ceat\\ce_ar26.pdf",
+  "status": "failed",
+  "reason": "Could not be retrieved while researching - only the exchange cover letter was found. Download from ceat.com/investors or NSE and drop into data/reports/ceat/.",
+  "bytes": 0,
+  "sha256": ""
+ }
+]

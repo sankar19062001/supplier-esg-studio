@@ -1,0 +1,118 @@
+{
+ "generated": "2026-12-01 20:07",
+ "state": "running",
+ "stages": {
+  "discover": "done",
+  "download": "done",
+  "gaps": "done"
+ },
+ "log": [
+  {
+   "t": 0.0,
+   "level": "info",
+   "stage": "discover",
+   "msg": "Starting evidence run for CEAT (supplier)."
+  },
+  {
+   "t": 0.4,
+   "level": "warn",
+   "stage": "discover",
+   "msg": "Could not open https://www.ceat.com/sustainability.html (HTTP 404 Not Found) - continuing with the directory."
+  },
+  {
+   "t": 0.4,
+   "level": "info",
+   "stage": "discover",
+   "msg": "6 candidate document(s) for CEAT: ce_cdp25, ce_assur, ce_nrp, ce_dma, ce_ar25, ce_ar26"
+  },
+  {
+   "t": 0.4,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://www.ceat.com/content/dam/ceat/ceat-revemp/pdf/cdp-response-fy-2025.pdf"
+  },
+  {
+   "t": 0.7,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved ce_cdp25 (1624 KB)."
+  },
+  {
+   "t": 0.7,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://www.ceat.com/content/dam/ceat/ceat-revemp/pdf/gri-and-brsr-assurance-statement.pdf"
+  },
+  {
+   "t": 1.0,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved ce_assur (1397 KB)."
+  },
+  {
+   "t": 1.0,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://www.ceat.com/content/dam/ceat/pdf/sustainability-page/ceat-sustainable-natural-rubber-policy.pdf"
+  },
+  {
+   "t": 1.4,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved ce_nrp (199 KB)."
+  },
+  {
+   "t": 1.4,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://www.ceat.com/content/dam/ceat/pdf/sustainability-page/ceat-double-materiality-report.pdf"
+  },
+  {
+   "t": 2.1,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved ce_dma (829 KB)."
+  },
+  {
+   "t": 2.1,
+   "level": "info",
+   "stage": "download",
+   "msg": "Downloading https://www.ceat.com/content/dam/ceat/pdf/CEATinsides210825Spreadwebupload1.pdf"
+  },
+  {
+   "t": 6.0,
+   "level": "ok",
+   "stage": "download",
+   "msg": "Saved ce_ar25 (32329 KB)."
+  },
+  {
+   "t": 6.0,
+   "level": "warn",
+   "stage": "download",
+   "msg": "ce_ar26: Could not be retrieved while researching - only the exchange cover letter was found. Download from ceat.com/investors or NSE and drop into data/reports/ceat/."
+  },
+  {
+   "t": 6.0,
+   "level": "warn",
+   "stage": "download",
+   "msg": "5 document(s) available, 1 could not be retrieved."
+  },
+  {
+   "t": 6.0,
+   "level": "warn",
+   "stage": "extract",
+   "msg": "GROQ_API_KEY is not set - skipping AI extraction (documents are still downloaded and indexed)."
+  },
+  {
+   "t": 6.0,
+   "level": "warn",
+   "stage": "gaps",
+   "msg": "39 indicator gap(s) written to the gap report."
+  }
+ ],
+ "groq": {
+  "model": "",
+  "calls": 0,
+  "tokens": 0
+ }
+}

@@ -1,0 +1,327 @@
+[
+ {
+  "id": "al",
+  "name": "Ashok Leyland",
+  "legal": "Ashok Leyland Limited",
+  "role": "buyer",
+  "ticker": "ASHOKLEY",
+  "bse": "500477",
+  "site": "https://www.ashokleyland.com",
+  "pages": [
+   "https://www.ashokleyland.com/investor/sustainability"
+  ],
+  "docs": [
+   {
+    "id": "al_brsr26",
+    "title": "BRSR FY2025-26 (with BRSR Core assurance)",
+    "type": "brsr",
+    "fy": "FY26",
+    "url": "https://nsearchives.nseindia.com/corporate/BRSR_500477_20072026173605.pdf",
+    "expect": [
+     "B"
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "al_sr25",
+    "title": "Sustainability Report 2024-25",
+    "type": "sr",
+    "fy": "FY25",
+    "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2025/10/Sustainability-Report-2024-25.pdf",
+    "expect": [
+     "B"
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "al_coc",
+    "title": "Supplier Code of Conduct (Jan 2024)",
+    "type": "policy",
+    "fy": "FY24",
+    "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/04/Supplier-Code-of-Conduct-090124.pdf",
+    "expect": [
+     "B"
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "al_proc",
+    "title": "Supplier ESG Assessment and Development Process",
+    "type": "policy",
+    "fy": "FY24",
+    "url": "https://www.ashokleyland.com/backend/wp-content/uploads/2024/04/Supplier-ESG-Assessment-and-Development-Process-1.pdf",
+    "expect": [
+     "B"
+    ],
+    "status": "directory",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "apollo",
+  "name": "Apollo Tyres",
+  "legal": "Apollo Tyres Limited",
+  "role": "supplier",
+  "category": "tyres",
+  "ticker": "APOLLOTYRE",
+  "bse": "500877",
+  "site": "https://corporate.apollotyres.com",
+  "pages": [
+   "https://corporate.apollotyres.com/en-in/sustainability-and-ethics/"
+  ],
+  "pathway": {
+   "cut": 0.375,
+   "by": 2035,
+   "basis": "evidence",
+   "note": "Scope 3 -37.5% by FY35 vs FY25 (Apollo SR FY26 pp.17, 35)."
+  },
+  "docs": [
+   {
+    "id": "ap_sr26",
+    "title": "Sustainability Report FY26",
+    "type": "sr",
+    "fy": "FY26",
+    "url": "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/reports-new/2026/Apollo%20Tyres_SR_FY26_Final.pdf",
+    "expect": [
+     1,
+     2,
+     3
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "ap_ar26",
+    "title": "Annual Report FY26 (contains BRSR)",
+    "type": "brsr",
+    "fy": "FY26",
+    "url": "https://nsearchives.nseindia.com/annual_reports/AR_29578_APOLLOTYRE_2025_2026_A_11077364_06072026125039.pdf",
+    "expect": [
+     1,
+     2
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "ap_tgt26",
+    "title": "Sustainability Targets (July 2026)",
+    "type": "policy",
+    "fy": "FY26",
+    "url": "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/others/others/Sustainability%20Target_July2026.pdf",
+    "expect": [
+     1,
+     2
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "ap_nrp",
+    "title": "Sustainable Natural Rubber Policy v3 (Dec 2025)",
+    "type": "policy",
+    "fy": "FY26",
+    "url": "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/policy/policy/ASNRP_V3_English_1st%20Dec25.pdf",
+    "expect": [
+     2,
+     3
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "ap_sr24",
+    "title": "ESG Report 2023-24",
+    "type": "sr",
+    "fy": "FY24",
+    "url": "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/sustainability-and-ethics/reports-new/2024/Sustainability%20Report-FY2024.pdf",
+    "expect": [
+     1,
+     2,
+     3
+    ],
+    "status": "directory",
+    "note": ""
+   }
+  ]
+ },
+ {
+  "id": "ceat",
+  "name": "CEAT",
+  "legal": "CEAT Limited",
+  "role": "supplier",
+  "category": "tyres",
+  "ticker": "CEATLTD",
+  "bse": "500878",
+  "site": "https://www.ceat.com",
+  "pages": [
+   "https://www.ceat.com/sustainability.html"
+  ],
+  "pathway": {
+   "cut": 0.0,
+   "by": 2035,
+   "basis": "none found",
+   "note": "No quantified Scope 3 / Cat 1 target found; SBTi status inconsistent in the CDP response."
+  },
+  "docs": [
+   {
+    "id": "ce_cdp25",
+    "title": "CDP Climate / Forests response FY2025",
+    "type": "cdp",
+    "fy": "FY25",
+    "url": "https://www.ceat.com/content/dam/ceat/ceat-revemp/pdf/cdp-response-fy-2025.pdf",
+    "expect": [
+     1,
+     2,
+     3
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "ce_assur",
+    "title": "GRI and BRSR assurance statement (SGS)",
+    "type": "assurance",
+    "fy": "FY25",
+    "url": "https://www.ceat.com/content/dam/ceat/ceat-revemp/pdf/gri-and-brsr-assurance-statement.pdf",
+    "expect": [
+     1
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "ce_nrp",
+    "title": "Sustainable Natural Rubber Policy",
+    "type": "policy",
+    "fy": "FY25",
+    "url": "https://www.ceat.com/content/dam/ceat/pdf/sustainability-page/ceat-sustainable-natural-rubber-policy.pdf",
+    "expect": [
+     2,
+     3
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "ce_dma",
+    "title": "Double Materiality Assessment Report",
+    "type": "policy",
+    "fy": "FY25",
+    "url": "https://www.ceat.com/content/dam/ceat/pdf/sustainability-page/ceat-double-materiality-report.pdf",
+    "expect": [
+     1,
+     2
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "ce_ar25",
+    "title": "Integrated Annual Report FY25",
+    "type": "sr",
+    "fy": "FY25",
+    "url": "https://www.ceat.com/content/dam/ceat/pdf/CEATinsides210825Spreadwebupload1.pdf",
+    "expect": [
+     1,
+     2,
+     3
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "ce_ar26",
+    "title": "Integrated Annual Report FY26 (BRSR inside)",
+    "type": "sr",
+    "fy": "FY26",
+    "url": "",
+    "expect": [
+     1,
+     2,
+     3
+    ],
+    "status": "manual",
+    "note": "Could not be retrieved while researching - only the exchange cover letter was found. Download from ceat.com/investors or NSE and drop into data/reports/ceat/."
+   }
+  ]
+ },
+ {
+  "id": "mrf",
+  "name": "MRF",
+  "legal": "MRF Limited",
+  "role": "supplier",
+  "category": "tyres",
+  "ticker": "MRF",
+  "bse": "500290",
+  "site": "https://www.mrftyres.com",
+  "pages": [
+   "https://www.mrftyres.com/investors"
+  ],
+  "pathway": {
+   "cut": 0.075,
+   "by": 2028,
+   "basis": "derived",
+   "note": "Scope 1+2 intensity -25% by FY28 (FY23 base) applied to the 30% manufacturing share of a tyre footprint. No Scope 3 target found."
+  },
+  "docs": [
+   {
+    "id": "mrf_brsr26",
+    "title": "BRSR FY2025-26 (with BRSR Core assurance)",
+    "type": "brsr",
+    "fy": "FY26",
+    "url": "https://nsearchives.nseindia.com/corporate/MRF_14072026183045_BRSR.pdf",
+    "expect": [
+     1,
+     2
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "mrf_db25",
+    "title": "ESG Databook FY24-25",
+    "type": "sr",
+    "fy": "FY25",
+    "url": "https://www.mrftyres.com/downloads/ESG-Databook-FY24-25.pdf",
+    "expect": [
+     1,
+     2,
+     3
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "mrf_brsr25",
+    "title": "BRSR FY2024-25",
+    "type": "brsr",
+    "fy": "FY25",
+    "url": "https://www.mrftyres.com/downloads/MRF-BRSR-FY-24-25.pdf",
+    "expect": [
+     1,
+     2
+    ],
+    "status": "directory",
+    "note": ""
+   },
+   {
+    "id": "mrf_brp",
+    "title": "Business Responsibility Policy",
+    "type": "policy",
+    "fy": "FY25",
+    "url": "https://www.mrftyres.com/downloads/Business-Responsibility-Policy.pdf",
+    "expect": [
+     2,
+     3
+    ],
+    "status": "directory",
+    "note": ""
+   }
+  ]
+ }
+]
