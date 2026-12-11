@@ -1,5 +1,1 @@
-{
-  "functions": {
-    "api/*.py": { "maxDuration": 60, "includeFiles": "{agent.py,data/bundle.json}" }
-  }
-}
+{"functions": {"api/*.py": {"maxDuration": 60}}}
