@@ -55,7 +55,7 @@ function statusChip(r) {
 function docOf(cid, did) { const d = [...co(cid).docs, ...((agentOf(cid)?.manifest) || [])].find(x => x.id === did); return d; }
 function docLink(cid, did) {
   const d = co(cid).docs.find(x => x.id === did); if (!d) return esc(did || '');
-  const local = SERVER ? `/api/file?co=${cid}&doc=${did}` : '';
+  const local = SERVER && !SERVER.serverless ? `/api/file?co=${cid}&doc=${did}` : '';
   return d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener" title="${esc(d.title)}">${esc(did)}</a>` : esc(did);
 }
 
@@ -133,7 +133,7 @@ async function addCompany(role) {
   const name = $('#an').value.trim(); if (!name) return;
   const body = { name, legal: $('#al').value.trim() || name, ticker: $('#at').value.trim(), role, category: S.cat, pages: $('#ap').value.split(/\s+/).filter(Boolean), urls: $('#au').value.split(/\s+/).filter(Boolean) };
   let c;
-  if (SERVER) { const r = await fetch('/api/company', { method: 'POST', body: JSON.stringify(body) }).then(r => r.json()); c = r.company; }
+  if (SERVER && !SERVER.serverless) { const r = await fetch('/api/company', { method: 'POST', body: JSON.stringify(body) }).then(r => r.json()); c = r.company; }
   else { const id = name.toLowerCase().replace(/[^a-z0-9]+/g, '').slice(0, 16); c = { id, name, legal: body.legal, role, category: S.cat, pages: body.pages, docs: body.urls.map((u, i) => ({ id: id + '_u' + i, title: u.split('/').pop(), type: 'sr', fy: '', url: u, expect: [1, 2, 3], status: 'user-url' })) }; }
   S.extra = [...S.extra.filter(e => e.id !== c.id), c]; if (role === 'supplier') S.sup = [...new Set([...S.sup, c.id])]; else S.buyer = c.id; save(); $('#dlg').close(); toast(`${name} added. Next: run the agent.`); location.hash = '#/agent'; render();
 }
@@ -164,7 +164,7 @@ function agentCard(c) {
   <div class="grid g2"><div><table><tr><th>Document</th><th>Type</th><th>FY</th><th>Status</th></tr>${docs.map(d => { const [k, t] = stat(d); return `<tr><td>${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a>` : esc(d.title)}<div class="tiny muted">${esc(d.id)}${d.note ? ' · ' + esc(d.note) : ''}</div></td><td>${esc(d.type)}</td><td>${esc(d.fy)}</td><td><span class="chip ${k}">${t}</span></td></tr>`; }).join('') || '<tr><td colspan="4" class="muted">No documents known yet. Add URLs or press Run agent to search.</td></tr>'}</table></div>
   <div><div class="log" id="log-${c.id}">${logHtml(LIVE[c.id]?.lines || (a?.run?.log || []).slice(-60))}${(LIVE[c.id]?.lines || a?.run?.log || []).length ? '' : '<span class="t">Log will appear here when the agent runs.</span>'}</div></div></div>
   ${need.length ? `<div class="callout warn" style="margin-top:12px"><b>I need your help to get ${need.length} file${need.length > 1 ? 's' : ''}</b>${need.map(d => `<div class="small">• <b>${esc(d.title)}</b> (${esc(d.fy)}) - ${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">open link</a> and save the PDF` : esc(d.note || 'search the company website or NSE / BSE filings')}</div>`).join('')}
-  <div class="small" style="margin-top:6px">Save into <code>data/reports/${c.id}/</code> (any file name), or upload here: <input type="file" accept="application/pdf" ${SERVER ? '' : 'disabled'} onchange="uploadPdf('${c.id}',this.files[0])"> then press <b>Run agent</b>.</div></div>` : ''}
+  <div class="small" style="margin-top:6px">Save into <code>data/reports/${c.id}/</code> (any file name), or upload here: <input type="file" accept="application/pdf" ${SERVER && !SERVER.serverless ? '' : 'disabled'} onchange="uploadPdf('${c.id}',this.files[0])"> then press <b>Run agent</b>.</div></div>` : ''}
   ${a?.gap_md ? `<div class="row" style="margin-top:8px"><a href="#" onclick="downloadGap('${c.id}');return false" class="small">⬇ Download gap report (.md)</a></div>` : ''}</div>`;
 }
 const logHtml = ls => (ls || []).map(l => `<div class="${l.level}"><span class="t">${String(l.t).padStart(5)}s</span> ${esc(l.msg)}</div>`).join('');
@@ -172,20 +172,51 @@ function updateLog(id) {
   const L = LIVE[id]; if (!L) return; const el = $('#log-' + id); if (el) { el.innerHTML = logHtml(L.lines); el.scrollTop = el.scrollHeight; }
   const st = $('#st-' + id); if (st) $$('.chip', st).forEach(ch => { const s = L.stages?.[ch.dataset.s]; ch.className = 'chip ' + (s === 'done' ? 'ok' : s === 'running' ? 'acc' : ''); });
 }
+const stepCall = async body => { try { const r = await fetch('/api/step', { method: 'POST', body: JSON.stringify(body) }); const j = await r.json().catch(() => ({ error: 'Server answered HTTP ' + r.status + ' (the step crashed or timed out)' })); if (!r.ok && !j.error) j.error = 'HTTP ' + r.status; return j; } catch (e) { return { error: e.message }; } };
 async function runAgent(id, force) {
+  if (LIVE[id]) return toast('Agent is already running for ' + co(id).name);
+  if (SERVER && SERVER.serverless) return runAgentSteps(id, force);
   try {
     const r = await fetch('/api/run', { method: 'POST', body: JSON.stringify({ company: id, force }) }).then(r => r.json()); if (r.error) throw new Error(r.error);
     LIVE[id] = { lines: [], stages: {}, job: r.job, next: 0 }; toast('Agent started for ' + co(id).name); poll(id);
   } catch (e) { toast('Could not start the agent: ' + e.message, 6000); }
 }
-const runAll = async force => { for (const c of [co(S.buyer), ...sups()]) await runAgent(c.id, force); };
-async function poll(id) {
-  const L = LIVE[id]; if (!L) return;
+/* Vercel mode: the browser drives the run one short step at a time (discover -> per document -> per indicator group -> finalize). Keep this tab open. */
+async function runAgentSteps(id, force) {
+  const c = co(id), t0 = Date.now(), L = LIVE[id] = { lines: [], stages: {} }, base = { company: id, co: c };
+  const add = ls => { (ls || []).forEach(l => L.lines.push({ ...l, t: +((Date.now() - t0) / 1000).toFixed(1) })); updateLog(id); };
+  const say = (msg, level = 'info', stage) => add([{ level, stage, msg }]);
+  const stage = (k, v) => { L.stages[k] = v; updateLog(id); };
+  const fail = m => { say('Run stopped: ' + m, 'error'); delete LIVE[id]; toast(c.name + ': ' + m, 8000); render(); };
+  const tokLog = []; let model = '', lastTok = 5500;
+  const pace = async () => { for (;;) { const now = Date.now(); while (tokLog.length && now - tokLog[0][0] > 61000) tokLog.shift(); const used = tokLog.reduce((a, e) => a + e[1], 0); if (used + lastTok <= 7000) return; const w = Math.ceil((tokLog[0][0] + 61000 - now) / 1000); say(`Pausing ${w}s to stay inside the per-minute token limit.`, 'info', 'extract'); await sleep(Math.max(1, w) * 1000); } };
   try {
-    const j = await fetch(`/api/jobs/${L.job}?since=${L.next}`).then(r => r.json()); L.lines.push(...j.log); L.next = j.next; L.stages = j.stages; updateLog(id);
-    if (j.state === 'running') return setTimeout(() => poll(id), 1500);
-    const ev = await fetch('/api/evidence?co=' + id).then(r => r.json()); window.AGENT[id] = ev; toast(`${co(id).name}: agent ${j.state}.`); delete LIVE[id]; render();
-  } catch (e) { setTimeout(() => poll(id), 3000); }
+    toast('Agent started for ' + c.name); stage('discover', 'running');
+    const d = await stepCall({ ...base, op: 'discover' }); if (d.error) return fail(d.error); add(d.log); stage('discover', 'done');
+    stage('download', 'running'); const manifest = [], todo = [];
+    for (const doc of d.docs) { const p = await stepCall({ ...base, op: 'prepare', doc, force }); if (p.error) { say(`${doc.id}: ${p.error}`, 'warn', 'download'); manifest.push({ id: doc.id, title: doc.title, type: doc.type, fy: doc.fy, url: doc.url, status: 'failed', reason: p.error, bytes: 0, sha256: '' }); continue; } add(p.log); manifest.push(p.rec); if (p.groups) todo.push({ doc, n: p.groups }); }
+    const ok = manifest.filter(m => m.status !== 'failed').length; say(`${ok} document(s) available, ${manifest.length - ok} could not be retrieved.`, ok === manifest.length ? 'ok' : 'warn', 'download'); stage('download', 'done');
+    const rows = [], rejected = [];
+    if (!SERVER.groq_key) say('GROQ_API_KEY is not set on the server - skipping AI extraction.', 'warn', 'extract');
+    else {
+      stage('extract', 'running');
+      for (const t of todo) for (let g = 0; g < t.n; g++) {
+        for (let attempt = 0; attempt < 6; attempt++) {
+          await pace(); const r = await stepCall({ ...base, op: 'extract', doc: t.doc, g, model });
+          if (r.model) model = r.model;
+          if (r.rate_limited) { say(`Groq rate limit - waiting ${Math.ceil(r.wait)}s.`, 'warn', 'extract'); await sleep(r.wait * 1000); continue; }
+          if (r.error) { say(`Extraction call failed: ${r.error}`, 'error', 'extract'); break; }
+          add(r.log); tokLog.push([Date.now(), r.tokens || lastTok]); if (r.tokens) lastTok = r.tokens; rows.push(...r.rows); rejected.push(...r.rejected); break;
+        }
+      }
+      stage('extract', 'done'); stage('verify', 'done');
+      say(`Verification: ${rows.filter(r => r.status === 'verified').length} verified, ${rows.filter(r => r.status === 'review').length} need review, ${rejected.length} rejected because the quote or number was not in the document.`, 'ok', 'verify');
+    }
+    const f = await stepCall({ ...base, op: 'finalize', manifest, rows, rejected, stages: L.stages, log: L.lines, groq: { model, calls: tokLog.length, tokens: tokLog.reduce((a, e) => a + e[1], 0) } }); if (f.error) return fail(f.error);
+    stage('gaps', 'done'); say(`${f.gaps.length} indicator gap(s) written to the gap report.`, f.gaps.length ? 'warn' : 'ok', 'gaps'); say('Run finished.', 'ok');
+    f.run.log = L.lines; f.run.stages = L.stages; window.AGENT[id] = f; try { localStorage.setItem('esg_agent_' + id, JSON.stringify(f)); } catch { }
+    toast(c.name + ': agent done.'); delete LIVE[id]; render();
+  } catch (e) { fail(e.message); }
 }
 async function replay(id) {
   const a = agentOf(id); if (!a) return; LIVE[id] = { lines: [], stages: {} }; const lines = a.run.log || [];
@@ -384,5 +415,6 @@ function vSources() {
 Object.assign(window, { S, set, save, render, openKey, toggleSup, openAdd, addCompany, runAgent, runAll, replay, uploadPdf, downloadGap, dataRequest, openManual, manualEnum, saveManual, rejectRow, setHyp, memo, toast, EF, PRESETS, $ });
 (async function boot() {
   try { if (location.protocol === 'file:') throw 0; const r = await fetch('/api/health', { cache: 'no-store' }); if (r.ok) { SERVER = await r.json(); for (const c of companies()) { try { const ev = await fetch('/api/evidence?co=' + c.id).then(r => r.json()); if (ev && ev.evidence && ev.evidence.rows) window.AGENT[c.id] = ev; } catch { } } try { const cs = await fetch('/api/companies').then(r => r.json()); cs.filter(c => !D.companies.some(d => d.id === c.id)).forEach(c => { if (!S.extra.some(e => e.id === c.id)) S.extra.push(c); }); } catch { } } } catch { }
+  try { for (const c of companies()) { const x = localStorage.getItem('esg_agent_' + c.id); if (x) window.AGENT[c.id] = JSON.parse(x); } } catch { }
   const v = (location.hash.match(/#\/(\w+)/) || [])[1]; if (v) S.view = v; render();
 })();

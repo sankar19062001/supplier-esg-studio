@@ -298,16 +298,21 @@ def route(d, cat, role):
     if t == 'brsr': return [c for c in cat if c['tier'] in (1, 2) and not c['id'].startswith('t2_src_sr')]
     return list(cat)
 
+def indicator_groups(d, cat, role, bundle):
+    """Indicators to look for in one document, split into groups of 12 (one model call each)."""
+    if role == 'buyer':
+        inds = [{'id': c['id'], 'label': c['label'], 'kind': 'num' if c['unit'] and c['unit'] not in ('', 'year') else 'text', 'unit': c['unit'], 'find': c['find']} for c in bundle['buyer_catalogue']]
+    else: inds = [c for c in route(d, cat, role) if c['kind'] != 'bool' or c['id'].startswith('t2_src_')]
+    return [inds[i:i + 12] for i in range(0, len(inds), 12)]
+
 def extract_doc(co, rec, cat, role, bundle, run, key):
     pages = read_pages(rec, run)
     if not pages or sum(len(p) for p in pages) < 200: return [], pages
     run.log(f"Read {rec['id']}: {len(pages)} pages, {sum(len(p) for p in pages) // 1000}K characters.", stage='read')
-    if role == 'buyer':
-        inds = [{'id': c['id'], 'label': c['label'], 'kind': 'num' if c['unit'] and c['unit'] not in ('', 'year') else 'text', 'unit': c['unit'], 'find': c['find']} for c in bundle['buyer_catalogue']]
-    else: inds = [c for c in route(rec, cat, role) if c['kind'] != 'bool' or c['id'].startswith('t2_src_')]
+    groups = indicator_groups(rec, cat, role, bundle)
     findings = []
     budget = max(4000, min(24000, int((TPM - 3500) * 2.8)))
-    for grp in [inds[i:i + 12] for i in range(0, len(inds), 12)]:
+    for grp in groups:
         idx, text = select_pages(pages, grp, budget)
         if not text: continue
         user = f"Company: {co['legal']}. Document: {rec['title']} ({rec['fy']}).\nINDICATORS TO FIND:\n" + '\n'.join(spec_line(c) for c in grp) + f"\n\nTEXT:\n{text}"
