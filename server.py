@@ -111,4 +111,4 @@ if __name__ == '__main__':
     print(f'Supplier ESG Studio  ->  http://localhost:{PORT}')
     print('  Groq key :', 'found' if os.environ.get('GROQ_API_KEY') else 'NOT SET - the agent will download and index documents but cannot extract')
     print('  pypdf    :', 'found' if _has('pypdf') else 'missing -> run: pip install pypdf')
-    ThreadingHTTPServer(('127.0.0.1', PORT), H).serve_forever()
+    ThreadingHTTPServer((os.environ.get('HOST', '127.0.0.1'), PORT), H).serve_forever()
