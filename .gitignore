@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.vercel
+# large source PDFs (re-download via the agent)
+data/reports/
+data/cache/
