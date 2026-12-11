@@ -1,1 +1,8 @@
-{"functions": {"api/*.py": {"maxDuration": 60}}}
+{
+  "functions": {
+    "api/health.py": { "maxDuration": 60, "includeFiles": "{agent.py,data/bundle.json}" },
+    "api/step.py": { "maxDuration": 60, "includeFiles": "{agent.py,data/bundle.json}" },
+    "api/chat.py": { "maxDuration": 60, "includeFiles": "{agent.py,data/bundle.json}" },
+    "api/models.py": { "maxDuration": 60, "includeFiles": "{agent.py,data/bundle.json}" }
+  }
+}
